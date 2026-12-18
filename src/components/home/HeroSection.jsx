@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { useDispatch } from 'react-redux';
-import { motion } from 'motion/react';
+import { motion as Motion } from 'motion/react';
 import { ArrowRight, ShieldCheck, Wrench, Truck, Sparkles, Star } from 'lucide-react';
 import { GARAGE_CONFIG, FUEL_TYPES } from '@/utils/constants';
 import { useTranslation } from '@/hooks/useTranslation';
@@ -93,20 +93,20 @@ export function HeroSection() {
             <h1 className="text-white">
               {words.map((word, idx) => (
                 <span key={idx} className="inline-block overflow-hidden mr-[0.24em] align-bottom">
-                  <motion.span
+                  <Motion.span
                     className="inline-block"
                     initial={reduced ? false : { y: '100%' }}
                     animate={{ y: 0 }}
                     transition={{ duration: 0.48, delay: idx * 0.06, ease: [0.2, 0.7, 0.2, 1] }}
                   >
                     {word}
-                  </motion.span>
+                  </Motion.span>
                 </span>
               ))}
             </h1>
 
             {/* Amber underline draw */}
-            <motion.div
+            <Motion.div
               initial={reduced ? false : { scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.65, delay: 0.35 }}
@@ -152,7 +152,7 @@ export function HeroSection() {
 
           {/* Right column: Mini Quick-Booking Card + Floating Stat Pill */}
           <div className="lg:col-span-5 space-y-4">
-            <motion.div
+            <Motion.div
               initial={reduced ? false : { opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.25 }}
@@ -161,10 +161,10 @@ export function HeroSection() {
               <div className="mb-4 flex items-center justify-between">
                 <div>
                   <span className="font-mono text-[11px] font-bold tracking-[0.14em] uppercase text-amber">
-                    QUICK BOOKING
+                    BOOK ONLINE
                   </span>
                   <h2 className="mt-1 text-xl font-bold text-white font-display">
-                    Check Slot & Estimate
+                    Find Your Service
                   </h2>
                 </div>
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber/15 px-3 py-1 font-mono text-xs font-bold text-amber">
@@ -231,7 +231,7 @@ export function HeroSection() {
                 </div>
 
                 <Button type="submit" size="lg" className="w-full mt-2">
-                  Continue to Slot Selection <ArrowRight className="h-4 w-4" />
+                  Continue <ArrowRight className="h-4 w-4" />
                 </Button>
               </form>
 
@@ -239,7 +239,7 @@ export function HeroSection() {
                 <Sparkles className="h-3.5 w-3.5 text-amber" />
                 Use code <span className="font-mono font-bold text-white">FIRST10</span> for 10% OFF
               </p>
-            </motion.div>
+            </Motion.div>
 
             {/* Stat strip */}
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">

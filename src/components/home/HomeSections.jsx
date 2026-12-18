@@ -1,7 +1,7 @@
 // src/components/home/HomeSections.jsx
 import { Link } from 'react-router';
 import { useDispatch, useSelector } from 'react-redux';
-import { motion } from 'motion/react';
+import { motion as Motion } from 'motion/react';
 import { toast } from 'sonner';
 import {
   Wrench,
@@ -64,7 +64,7 @@ export function ServicesGridSection() {
         <SectionHeader
           eyebrow="WORKSHOP CAPABILITIES"
           title="Dealer-Grade Car Services"
-          description="From 10,000 km synthetic oil maintenance to European ECU diagnostics and Glasurit paint booth repairs."
+          description="Servicing, diagnostics, and repairs for every drive."
           action={
             <Link to="/services">
               <Button variant="line">
@@ -86,7 +86,7 @@ export function ServicesGridSection() {
             : items.slice(0, 8).map((srv, idx) => {
                 const Icon = ICON_MAP[srv.icon] || Wrench;
                 return (
-                  <motion.div
+                  <Motion.div
                     key={srv.id}
                     initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -133,7 +133,7 @@ export function ServicesGridSection() {
                         </div>
                       </Card>
                     </Link>
-                  </motion.div>
+                  </Motion.div>
                 );
               })}
         </div>
@@ -152,7 +152,7 @@ export function PackagesSection() {
         <SectionHeader
           eyebrow="PERIODIC PACKAGES"
           title="Fixed-Price Service Plans"
-          description="Switch vehicle category to see exact all-inclusive INR pricing for Hatchback, Sedan, and SUV models."
+          description="Choose your vehicle type to see upfront pricing."
           action={
             <Tabs
               tabs={VEHICLE_CATEGORIES}
@@ -224,22 +224,22 @@ export function HowItWorksSection() {
     {
       num: '01',
       title: 'Book in 60 Seconds',
-      desc: 'Pick your car, select a service or package, and lock your preferred slot online.',
+      desc: 'Choose your car, service, and preferred time.',
     },
     {
       num: '02',
       title: 'Free Insured Pickup',
-      desc: 'Our uniformed driver collects your car with digital condition photos & odometer log.',
+      desc: 'We collect your car and record its condition.',
     },
     {
       num: '03',
       title: 'Live Bay Updates',
-      desc: 'Approve any extra estimate digitally and watch workshop photos in real time.',
+      desc: 'Approve estimates and follow progress online.',
     },
     {
       num: '04',
       title: 'Road Test & Delivery',
-      desc: '40-point QC pass, foam wash, GST invoice, and doorstep drop with 30-day warranty.',
+      desc: 'Get a quality check, clear invoice, and doorstep delivery.',
     },
   ];
 
@@ -249,7 +249,7 @@ export function HowItWorksSection() {
         <SectionHeader
           eyebrow="HOW IT WORKS"
           title="Zero Workshop Hassle"
-          description="Four transparent steps from your driveway to our hydraulic bay and back."
+          description="Book, approve, track, and get your car back."
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s) => (
@@ -276,7 +276,7 @@ export function LiveTrackerPreviewSection() {
           dark
           eyebrow="REAL-TIME TELEMETRY"
           title="Live Job Tracking From Bay to Driveway"
-          description="No more calling for updates. Track every stage, mechanic name, photo proof, and cost approval in one live timeline."
+          description="Follow repairs, approvals, and delivery in real time."
           action={
             <Link to="/track">
               <Button>
@@ -369,7 +369,7 @@ export function HealthCheckPreviewSection() {
                 <GaugeMeter score={86} label="Vehicle Health" />
               </div>
               <p className="mt-4 text-sm text-[var(--text-muted)]">
-                Every car receives a color-coded Green / Amber / Red inspection scorecard with mechanic photos.
+                Get a clear inspection report with photos and measurements.
               </p>
             </Card>
           </div>
@@ -378,7 +378,7 @@ export function HealthCheckPreviewSection() {
             <SectionHeader
               eyebrow="DIGITAL DIAGNOSTICS"
               title="Know Exactly What Your Car Needs"
-              description="We never upsell parts you do not need. Every amber or red item comes with a measurement and photo."
+              description="Clear findings, backed by measurements and photos."
             />
             <div className="grid gap-3 sm:grid-cols-2">
               {checks.map((c) => (
@@ -529,7 +529,7 @@ export function FaqSection() {
             <SectionHeader
               eyebrow="QUESTIONS ANSWERED"
               title="Frequently Asked"
-              description="Everything you need to know about OEM parts, pickup & drop, and our 30-day warranty."
+              description="Service, pickup, and warranty details."
             />
           </div>
           <div className="lg:col-span-8">
@@ -552,7 +552,7 @@ export function FinalCtaMapSection() {
             </span>
             <h2 className="text-white">Ready For A Smoother, Safer Drive?</h2>
             <p className="text-muted-dark">
-              Drop by our 12-bay facility on SG Highway or book a free doorstep pickup in 60 seconds.
+              Visit our SG Highway workshop or book free doorstep pickup.
             </p>
             <div className="space-y-2.5 text-sm text-white/90">
               <p className="flex items-start gap-2.5">

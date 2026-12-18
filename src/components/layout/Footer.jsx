@@ -43,7 +43,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-sm text-muted-dark leading-relaxed">
-              Dealer-grade multi-brand car workshop with OEM diagnostics, paint booth, and transparent INR billing.
+              Reliable multi-brand car care in Ahmedabad.
             </p>
             <div className="space-y-2 text-xs text-muted-dark font-mono">
               <p className="flex items-start gap-2">
@@ -123,7 +123,7 @@ export function Footer() {
               Car Care Alerts
             </h3>
             <p className="mt-4 text-sm text-muted-dark">
-              Seasonal AC, monsoon & service reminders plus exclusive INR discount codes.
+              Service reminders and seasonal offers.
             </p>
             <form onSubmit={handleSubscribe} className="mt-4 space-y-2.5">
               <input

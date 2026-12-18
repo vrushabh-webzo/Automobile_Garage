@@ -57,7 +57,7 @@ export function InstantEstimate() {
         <SectionHeader
           eyebrow="TRANSPARENT PRICING"
           title="Instant Service Estimate"
-          description="Select your car brand, fuel type, and required jobs to see an upfront INR price range—zero hidden dealer markups."
+          description="Choose your car and services for an upfront price range."
         />
 
         <div className="mt-10 grid gap-6 lg:grid-cols-12">

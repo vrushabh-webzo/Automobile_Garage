@@ -44,7 +44,7 @@ export default function ServicesPage() {
         <SectionHeader
           eyebrow="ALL WORKSHOP SERVICES"
           title="Precision Maintenance & Repairs"
-          description="Transparent INR pricing ranges with genuine OEM parts and a 30-day / 1,500 km warranty."
+          description="Clear price ranges and a 30-day workmanship warranty."
         />
 
         {/* Filters */}

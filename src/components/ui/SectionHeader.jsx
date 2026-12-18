@@ -1,5 +1,5 @@
 // src/components/ui/SectionHeader.jsx
-import { motion } from 'motion/react';
+import { motion as Motion } from 'motion/react';
 
 export function SectionHeader({
   eyebrow,
@@ -11,16 +11,16 @@ export function SectionHeader({
   className = '',
 }) {
   return (
-    <motion.div
+    <Motion.div
       initial={{ opacity: 0, y: 22 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.55, ease: [0.2, 0.7, 0.2, 1] }}
-      className={`flex flex-col gap-4 ${
+      className={`flex flex-col gap-3 ${
         align === 'center' ? 'items-center text-center' : 'md:flex-row md:items-end md:justify-between'
       } ${className}`}
     >
-      <div className={align === 'center' ? 'max-w-2xl' : 'max-w-2xl'}>
+      <div className="max-w-2xl">
         {eyebrow && (
           <div
             className={`mb-3 flex items-center gap-3 font-mono text-xs font-bold tracking-[0.14em] uppercase ${
@@ -34,7 +34,7 @@ export function SectionHeader({
         <h2 className={dark ? 'text-white' : 'text-[var(--text-primary)]'}>{title}</h2>
         {description && (
           <p
-            className={`mt-3 text-base md:text-lg ${
+            className={`mt-3 max-w-xl text-sm leading-relaxed md:text-base ${
               dark ? 'text-muted-dark' : 'text-[var(--text-muted)]'
             }`}
           >
@@ -43,6 +43,6 @@ export function SectionHeader({
         )}
       </div>
       {action && <div className="shrink-0">{action}</div>}
-    </motion.div>
+    </Motion.div>
   );
 }

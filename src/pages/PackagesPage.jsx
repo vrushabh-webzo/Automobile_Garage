@@ -30,7 +30,7 @@ export default function PackagesPage() {
           <SectionHeader
             eyebrow="SIDE-BY-SIDE"
             title="Compare Service Packages"
-            description="Every checklist item included across our 4 periodic maintenance tiers."
+            description="Compare what's included in each service tier."
           />
 
           <Card className="mt-10 overflow-x-auto">

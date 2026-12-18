@@ -56,8 +56,8 @@ export function AboutPage() {
           <SectionHeader
             dark
             eyebrow="OUR STORY"
-            title="Built By Engineers Tired Of Opaque Dealership Bills"
-            description={`${GARAGE_CONFIG.name} was founded in ${GARAGE_CONFIG.city} 15 years ago with one mission: deliver dealer-grade diagnostics, factory-spec tools, and 100% honest INR pricing.`}
+            title="Expert care. Clear pricing."
+            description="Independent car care in Ahmedabad, backed by experienced technicians and modern diagnostics."
           />
         </div>
       </section>
@@ -75,7 +75,7 @@ export function BlogListPage() {
         <SectionHeader
           eyebrow="OWNER GUIDES"
           title="Car Care Tips For Indian Roads"
-          description="Practical maintenance guides written by our master technicians."
+          description="Straightforward advice for Indian roads."
         />
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {blogData.map((post) => (
@@ -164,7 +164,7 @@ export function ContactPage() {
         <SectionHeader
           eyebrow="GET IN TOUCH"
           title="Talk To A Service Advisor"
-          description="Call, WhatsApp, or visit our SG Highway workshop in Ahmedabad."
+          description="Call, WhatsApp, or visit our SG Highway workshop."
         />
 
         <div className="mt-10 grid gap-8 lg:grid-cols-12">
