@@ -12,15 +12,7 @@ const getInitialTheme = () => {
   return 'light';
 };
 
-const getInitialLang = () => {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.LANG);
-    if (saved === 'en' || saved === 'hi' || saved === 'gu') return saved;
-  } catch {
-    // ignore
-  }
-  return 'en';
-};
+const getInitialLang = () => 'en';
 
 const uiSlice = createSlice({
   name: 'ui',

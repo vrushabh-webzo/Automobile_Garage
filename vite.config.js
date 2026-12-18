@@ -14,21 +14,21 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'robots.txt'],
+      includeAssets: ['logo.png', 'robots.txt'],
       manifest: {
-        name: 'Apex Torque Motors — Precision Auto Care',
-        short_name: 'Apex Torque',
+        name: 'Samarth Autocare — Multi Car Workshop',
+        short_name: 'Samarth Autocare',
         description:
-          'Dealer-grade multi-brand automobile garage in Ahmedabad, India. Periodic service, diagnostics, denting-painting & live job tracking.',
+          'Multi Car Workshop in Ahmedabad, India. Periodic service, diagnostics, denting-painting & live job tracking.',
         theme_color: '#171A1E',
         background_color: '#F2F0EB',
         display: 'standalone',
         start_url: '/',
         icons: [
           {
-            src: '/favicon.svg',
-            sizes: 'any',
-            type: 'image/svg+xml',
+            src: '/logo.png',
+            sizes: '512x512',
+            type: 'image/png',
             purpose: 'any maskable',
           },
         ],

@@ -408,7 +408,7 @@ export function WhyChooseUsSection() {
     <section className="border-y border-[var(--border-line)] bg-[var(--surface-subtle)]/55 py-16 md:py-24">
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6">
         <SectionHeader
-          eyebrow="THE APEX STANDARD"
+          eyebrow="THE SAMARTH STANDARD"
           title="Built To Earn Your Trust"
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
@@ -591,7 +591,7 @@ export function FinalCtaMapSection() {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-[20px] border border-white/15 bg-steel-800">
               <iframe
-                title="Apex Torque Motors Ahmedabad Map"
+                title="Samarth Autocare Ahmedabad Map"
                 src={GARAGE_CONFIG.mapEmbedUrl}
                 className="h-80 w-full border-0"
                 loading="lazy"

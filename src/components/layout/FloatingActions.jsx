@@ -103,7 +103,7 @@ export function FloatingActions() {
         </button>
 
         <a
-          href={`https://wa.me/${GARAGE_CONFIG.whatsappNumber}?text=Hi%20Apex%20Torque%2C%20I%20need%20help%20with%20car%20service.`}
+          href={`https://wa.me/${GARAGE_CONFIG.whatsappNumber}?text=Hi%20Samarth%20Autocare%2C%20I%20need%20help%20with%20car%20service.`}
           target="_blank"
           rel="noreferrer"
           aria-label="Chat on WhatsApp"

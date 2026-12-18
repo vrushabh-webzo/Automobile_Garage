@@ -73,7 +73,7 @@ export function HeroSection() {
       <div className="absolute inset-0 overflow-hidden">
         <img
           src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1600&q=80&fm=webp"
-          alt="Technician inspecting a car inside Apex Torque Motors workshop"
+          alt="Technician inspecting a car inside Samarth Autocare Multi Car Workshop"
           width={1600}
           height={900}
           className={`h-full w-full object-cover opacity-25 ${reduced ? '' : 'animate-ken-burns'}`}

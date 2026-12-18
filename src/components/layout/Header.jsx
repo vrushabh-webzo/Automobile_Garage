@@ -9,14 +9,12 @@ import {
   Moon,
   Menu,
   X,
-  Wrench,
   Clock,
   Truck,
   User,
-  Globe,
   ShieldAlert,
 } from 'lucide-react';
-import { toggleTheme, setLang, setMobileDrawerOpen, setRsaModalOpen } from '@/features/ui/uiSlice';
+import { toggleTheme, setMobileDrawerOpen, setRsaModalOpen } from '@/features/ui/uiSlice';
 import { GARAGE_CONFIG } from '@/utils/constants';
 import { useTranslation } from '@/hooks/useTranslation';
 import { Button } from '@/components/ui/Button';
@@ -25,7 +23,7 @@ export function Header() {
   const dispatch = useDispatch();
   const { theme, mobileDrawerOpen } = useSelector((s) => s.ui);
   const { user } = useSelector((s) => s.auth);
-  const { t, lang } = useTranslation();
+  const { t } = useTranslation();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -68,21 +66,6 @@ export function Header() {
               <ShieldAlert className="h-3.5 w-3.5" />
               24x7 SOS
             </button>
-            <div className="flex items-center gap-1 border-l border-white/15 pl-3">
-              <Globe className="h-3.5 w-3.5 text-muted-dark" />
-              {['en', 'hi', 'gu'].map((code) => (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => dispatch(setLang(code))}
-                  className={`cursor-pointer rounded px-1.5 py-0.5 font-mono text-[10px] uppercase transition-colors ${
-                    lang === code ? 'bg-amber text-amber-ink font-bold' : 'text-white/70 hover:text-white'
-                  }`}
-                >
-                  {code}
-                </button>
-              ))}
-            </div>
           </div>
         </div>
       </div>
@@ -97,15 +80,19 @@ export function Header() {
       >
         <div className="mx-auto flex max-w-[1320px] items-center justify-between gap-4 px-4 sm:px-6">
           <Link to="/" className="flex items-center gap-2.5 group">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-steel-900 text-amber transition-transform group-hover:rotate-12 dark:bg-amber dark:text-amber-ink">
-              <Wrench className="h-5 w-5" />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Samarth Autocare logo"
+              width={40}
+              height={40}
+              className="h-10 w-10 rounded-xl bg-white object-contain p-0.5 shadow-sm transition-transform group-hover:scale-105"
+            />
             <div>
               <span className="block font-display text-lg font-extrabold tracking-tight leading-none">
                 {GARAGE_CONFIG.shortName}
               </span>
               <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-[var(--text-muted)]">
-                {GARAGE_CONFIG.city}
+                {GARAGE_CONFIG.subtitle}
               </span>
             </div>
           </Link>

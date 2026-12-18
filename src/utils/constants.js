@@ -1,8 +1,9 @@
 // src/utils/constants.js
 export const GARAGE_CONFIG = {
-  name: 'Apex Torque Motors',
-  shortName: 'Apex Torque',
-  tagline: 'Dealer-Grade Precision. Honest Workshop Pricing.',
+  name: 'Samarth Autocare',
+  shortName: 'Samarth Autocare',
+  subtitle: 'Multi Car Workshop',
+  tagline: 'Multi Car Workshop • Dealer-Grade Precision.',
   city: 'Ahmedabad',
   state: 'Gujarat',
   country: 'India',
@@ -11,7 +12,7 @@ export const GARAGE_CONFIG = {
   phone: '+91 79 4800 9210',
   phoneHref: 'tel:+917948009210',
   whatsappNumber: '917948009210',
-  email: 'service@apextorque.in',
+  email: 'service@samarthautocare.in',
   hoursWeekday: 'Mon–Sat: 8:30 AM – 8:30 PM',
   hoursSunday: 'Sun: 9:30 AM – 5:00 PM',
   gstin: '24AABCA8942K1Z5',

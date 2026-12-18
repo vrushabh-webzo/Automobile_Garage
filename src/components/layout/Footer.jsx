@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
 import { toast } from 'sonner';
-import { Wrench, Phone, Mail, MapPin, ArrowUpRight, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, ArrowUpRight, Clock } from 'lucide-react';
 import { GARAGE_CONFIG } from '@/utils/constants';
 import { Button } from '@/components/ui/Button';
 
@@ -26,15 +26,19 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <Link to="/" className="inline-flex items-center gap-2.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber text-amber-ink">
-                <Wrench className="h-5 w-5" />
-              </div>
+              <img
+                src="/logo.png"
+                alt="Samarth Autocare logo"
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-xl bg-white object-contain p-0.5"
+              />
               <div>
                 <span className="block font-display text-lg font-extrabold leading-none">
                   {GARAGE_CONFIG.name}
                 </span>
                 <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-muted-dark">
-                  {GARAGE_CONFIG.cityState}
+                  {GARAGE_CONFIG.subtitle}
                 </span>
               </div>
             </Link>
