@@ -11,9 +11,9 @@
     "format": "prettier --write \"src/**/*.{js,jsx,css,json}\""
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "^5.1.1",
     "@fontsource-variable/inter": "^5.1.1",
     "@fontsource-variable/jetbrains-mono": "^5.1.1",
+    "@fontsource-variable/archivo": "^5.1.1",
     "@hookform/resolvers": "^4.1.0",
     "@reduxjs/toolkit": "^2.5.1",
     "embla-carousel-react": "^8.5.2",
