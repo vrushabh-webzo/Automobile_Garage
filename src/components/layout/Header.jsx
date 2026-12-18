@@ -89,9 +89,6 @@ export function Header() {
               <span className="block font-display text-lg font-extrabold tracking-tight leading-none">
                 {GARAGE_CONFIG.shortName}
               </span>
-              <span className="font-mono text-[10px] tracking-[0.14em] uppercase text-[var(--text-muted)]">
-                {GARAGE_CONFIG.subtitle}
-              </span>
             </div>
           </Link>
 
