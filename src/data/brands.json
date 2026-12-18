@@ -1,0 +1,117 @@
+[
+  {
+    "id": "maruti",
+    "name": "Maruti Suzuki",
+    "multiplier": 1.0,
+    "models": [
+      { "name": "Swift", "segment": "Hatchback" },
+      { "name": "Baleno", "segment": "Hatchback" },
+      { "name": "WagonR", "segment": "Hatchback" },
+      { "name": "Dzire", "segment": "Sedan" },
+      { "name": "Brezza", "segment": "SUV" },
+      { "name": "Grand Vitara", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "hyundai",
+    "name": "Hyundai",
+    "multiplier": 1.05,
+    "models": [
+      { "name": "i20", "segment": "Hatchback" },
+      { "name": "Grand i10 Nios", "segment": "Hatchback" },
+      { "name": "Aura", "segment": "Sedan" },
+      { "name": "Verna", "segment": "Sedan" },
+      { "name": "Venue", "segment": "SUV" },
+      { "name": "Creta", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "tata",
+    "name": "Tata Motors",
+    "multiplier": 1.05,
+    "models": [
+      { "name": "Tiago", "segment": "Hatchback" },
+      { "name": "Altroz", "segment": "Hatchback" },
+      { "name": "Tigor", "segment": "Sedan" },
+      { "name": "Punch", "segment": "SUV" },
+      { "name": "Nexon", "segment": "SUV" },
+      { "name": "Harrier", "segment": "SUV" },
+      { "name": "Safari", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "mahindra",
+    "name": "Mahindra",
+    "multiplier": 1.15,
+    "models": [
+      { "name": "XUV 3XO", "segment": "SUV" },
+      { "name": "Thar", "segment": "SUV" },
+      { "name": "Scorpio-N", "segment": "SUV" },
+      { "name": "XUV700", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "honda",
+    "name": "Honda",
+    "multiplier": 1.12,
+    "models": [
+      { "name": "Amaze", "segment": "Sedan" },
+      { "name": "City", "segment": "Sedan" },
+      { "name": "Elevate", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "multiplier": 1.18,
+    "models": [
+      { "name": "Glanza", "segment": "Hatchback" },
+      { "name": "Urban Cruiser Hyryder", "segment": "SUV" },
+      { "name": "Innova Hycross", "segment": "SUV" },
+      { "name": "Fortuner", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "kia",
+    "name": "Kia",
+    "multiplier": 1.12,
+    "models": [
+      { "name": "Sonet", "segment": "SUV" },
+      { "name": "Seltos", "segment": "SUV" },
+      { "name": "Carens", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "multiplier": 2.15,
+    "models": [
+      { "name": "3 Series", "segment": "Sedan" },
+      { "name": "5 Series", "segment": "Sedan" },
+      { "name": "X1", "segment": "SUV" },
+      { "name": "X3", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "mercedes",
+    "name": "Mercedes-Benz",
+    "multiplier": 2.25,
+    "models": [
+      { "name": "C-Class", "segment": "Sedan" },
+      { "name": "E-Class", "segment": "Sedan" },
+      { "name": "GLA", "segment": "SUV" },
+      { "name": "GLC", "segment": "SUV" }
+    ]
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "multiplier": 2.2,
+    "models": [
+      { "name": "A4", "segment": "Sedan" },
+      { "name": "A6", "segment": "Sedan" },
+      { "name": "Q3", "segment": "SUV" },
+      { "name": "Q5", "segment": "SUV" }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "en": {
+    "nav": {
+      "services": "Services",
+      "packages": "Packages",
+      "track": "Live Tracker",
+      "gallery": "Gallery",
+      "about": "About",
+      "blog": "Car Care Blog",
+      "contact": "Contact",
+      "book": "Book Service"
+    },
+    "hero": {
+      "eyebrow": "DEALER-GRADE MULTI-BRAND WORKSHOP • AHMEDABAD",
+      "headline": "Precision Car Care Built For Indian Roads.",
+      "subtext": "OEM-grade diagnostics, transparent INR estimates, free doorstep pickup & drop, and live photo updates from our workshop bay to your phone.",
+      "ctaPrimary": "Book Service",
+      "ctaSecondary": "Get Instant Estimate"
+    },
+    "announcement": "Free Doorstep Pickup & Drop across Ahmedabad • 30-Day / 1,500 km Work Warranty"
+  },
+  "hi": {
+    "nav": {
+      "services": "सेवाएं",
+      "packages": "पैकेज",
+      "track": "लाइव ट्रैकर",
+      "gallery": "गैलरी",
+      "about": "हमारे बारे में",
+      "blog": "कार केयर ब्लॉग",
+      "contact": "संपर्क",
+      "book": "सर्विस बुक करें"
+    },
+    "hero": {
+      "eyebrow": "डीलर-ग्रेड मल्टी-ब्रांड वर्कशॉप • अहमदाबाद",
+      "headline": "भारतीय सड़कों के लिए सटीक कार केयर।",
+      "subtext": "OEM-ग्रेड डायग्नोस्टिक्स, पारदर्शी कीमतें, मुफ्त पिकअप और ड्रॉप, और वर्कशॉप बे से आपके फोन पर लाइव फोटो अपडेट।",
+      "ctaPrimary": "सर्विस बुक करें",
+      "ctaSecondary": "तुरंत अनुमान पाएं"
+    },
+    "announcement": "अहमदाबाद में मुफ्त पिकअप और ड्रॉप • 30-दिन / 1,500 किमी सर्विस वारंटी"
+  },
+  "gu": {
+    "nav": {
+      "services": "સેવાઓ",
+      "packages": "પેકેજો",
+      "track": "લાઇવ ટ્રેકર",
+      "gallery": "ગેલેરી",
+      "about": "અમારા વિશે",
+      "blog": "કાર કેર બ્લોગ",
+      "contact": "સંપર્ક",
+      "book": "સર્વિસ બુક કરો"
+    },
+    "hero": {
+      "eyebrow": "ડીલર-ગ્રેડ મલ્ટી-બ્રાન્ડ વર્કશોપ • અમદાવાદ",
+      "headline": "ભારતીય રસ્તાઓ માટે સચોટ કાર કેર.",
+      "subtext": "OEM-ગ્રેડ ડાયગ્નોસ્ટિક્સ, પારદર્શક કિંમતો, મફત પિકઅપ અને ડ્રોપ, અને વર્કશોપથી તમારા ફોન પર લાઇવ ફોટો અપડેટ્સ.",
+      "ctaPrimary": "સર્વિસ બુક કરો",
+      "ctaSecondary": "તાત્કાલિક અંદાજ મેળવો"
+    },
+    "announcement": "અમદાવાદમાં મફત પિકઅપ અને ડ્રોપ • 30-દિવસ / 1,500 કિમી સર્વિસ વોરંટી"
+  }
+}

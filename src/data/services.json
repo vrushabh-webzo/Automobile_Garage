@@ -1,0 +1,286 @@
+[
+  {
+    "id": "srv-periodic",
+    "slug": "periodic-car-service",
+    "name": "Periodic Maintenance Service",
+    "category": "Periodic",
+    "icon": "Wrench",
+    "shortDesc": "5W-30 / 0W-20 synthetic oil change, OEM filters, brake cleaning & 40-point digital check.",
+    "priceMin": 2999,
+    "priceMax": 6499,
+    "duration": "3–4 Hours",
+    "warranty": "30 Days / 1,500 km",
+    "rating": 4.9,
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Fully synthetic engine oil replacement (Castrol / Shell / OEM)",
+      "OEM oil filter, air filter & cabin AC filter replacement",
+      "Front & rear brake pad inspection & caliper greasing",
+      "Coolant, brake fluid & windshield washer top-up",
+      "40-point digital health check report with photos"
+    ],
+    "faqs": [
+      {
+        "q": "Which engine oil grade do you use?",
+        "a": "We strictly follow your vehicle manufacturer's viscosity spec (0W-20, 5W-30, or 5W-40) using sealed OEM or Castrol Edge/Shell Helix Ultra packs."
+      },
+      {
+        "q": "Does this affect my manufacturer warranty?",
+        "a": "No. Under Indian competition norms, servicing with OEM-spec parts and fluids at an independent workshop preserves your warranty."
+      }
+    ]
+  },
+  {
+    "id": "srv-ac",
+    "slug": "ac-service-and-gas-refill",
+    "name": "AC Service & Gas Recharge",
+    "category": "AC & Cooling",
+    "icon": "Snowflake",
+    "shortDesc": "Automated R134a / R1234yf recovery, vacuum leak test, condenser wash & vent temp check.",
+    "priceMin": 1899,
+    "priceMax": 4299,
+    "duration": "2 Hours",
+    "warranty": "60 Days Cooling Warranty",
+    "rating": 4.8,
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Automated AC refrigerant recovery & exact gram recharge",
+      "Compressor oil top-up & UV dye leak detection",
+      "High-pressure condenser fin & evaporator coil cleaning",
+      "Cabin pollen filter sanitization & anti-bacterial mist",
+      "Vent temperature drop test (target < 8°C)"
+    ],
+    "faqs": [
+      {
+        "q": "How do I know if my AC has a leak?",
+        "a": "Our automated AC station pulls a deep 20-minute vacuum before refilling. If pressure drops, we pinpoint the leak using UV dye before charging."
+      }
+    ]
+  },
+  {
+    "id": "srv-dent-paint",
+    "slug": "denting-and-booth-painting",
+    "name": "Denting & Paint Booth Finish",
+    "category": "Body & Paint",
+    "icon": "Paintbrush",
+    "shortDesc": "Computerized spectrophotometer color match, dust-free baking booth & 2-year paint warranty.",
+    "priceMin": 3499,
+    "priceMax": 9500,
+    "duration": "24–48 Hours",
+    "warranty": "2 Years Color & Peeling",
+    "rating": 4.9,
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Precision dent pulling without excess body filler",
+      "Nippon / Glasurit 2K primer & basecoat color match",
+      "Heated dust-free spray booth curing",
+      "High-gloss clear coat & multi-stage wet sanding polish",
+      "Panel gap alignment & clip replacement"
+    ],
+    "faqs": [
+      {
+        "q": "Will the painted panel match my car's factory shade?",
+        "a": "Yes. We scan your adjacent panel with a digital spectrophotometer to compensate for sun fade and match 100%."
+      }
+    ]
+  },
+  {
+    "id": "srv-diagnostics",
+    "slug": "obd-ecu-diagnostics",
+    "name": "OBD-II & ECU Diagnostics",
+    "category": "Diagnostics",
+    "icon": "Cpu",
+    "shortDesc": "Dealer-level live telemetry scan for check-engine lights, ABS, airbag & gearbox faults.",
+    "priceMin": 999,
+    "priceMax": 2499,
+    "duration": "45–60 Mins",
+    "warranty": "Scan Report Included",
+    "rating": 4.9,
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Full-system OBD-II fault code readout across all ECUs",
+      "Live sensor waveform analysis (O2, MAF, fuel rail, boost)",
+      "DPF regeneration & throttle body calibration",
+      "Battery & alternator ripple load test",
+      "Printed & WhatsApp PDF diagnostic report"
+    ],
+    "faqs": [
+      {
+        "q": "Do you support BMW, Mercedes, and Audi fault codes?",
+        "a": "Yes, we run OEM-compatible diagnostic suites for European luxury marques as well as all Indian mass-market brands."
+      }
+    ]
+  },
+  {
+    "id": "srv-brakes",
+    "slug": "brake-and-rotor-overhaul",
+    "name": "Brake Pads, Discs & Fluid",
+    "category": "Brakes & Suspension",
+    "icon": "Disc",
+    "shortDesc": "OEM/Brembo pad replacement, disc skimming, caliper pin lubrication & DOT-4 bleeding.",
+    "priceMin": 2199,
+    "priceMax": 5899,
+    "duration": "2 Hours",
+    "warranty": "30 Days / 2,000 km",
+    "rating": 4.8,
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Front & rear brake pad replacement (OEM / Bosch / Brembo)",
+      "Brake disc run-out measurement & lathe resurfacing",
+      "Caliper slide pin cleaning & high-temp silicone grease",
+      "Complete DOT-4 brake fluid pressure bleed",
+      "Road test for pedal bite & ABS modulation"
+    ],
+    "faqs": [
+      {
+        "q": "When should brake pads be replaced?",
+        "a": "Whenever pad thickness drops below 3mm or you hear metallic squealing under braking."
+      }
+    ]
+  },
+  {
+    "id": "srv-suspension",
+    "slug": "suspension-and-steering-care",
+    "name": "Suspension & Steering Overhaul",
+    "category": "Brakes & Suspension",
+    "icon": "Activity",
+    "shortDesc": "Shock absorbers, lower arm bushes, link rods & steering rack restoration for silent rides.",
+    "priceMin": 3299,
+    "priceMax": 8999,
+    "duration": "4–5 Hours",
+    "warranty": "6 Months on Parts",
+    "rating": 4.7,
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Strut, shock absorber & coil spring inspection",
+      "Lower arm ball joint, bush & stabilizer link replacement",
+      "Steering rack boot & tie-rod end check",
+      "Subframe torque check with calibrated torque wrench",
+      "Post-repair 3D wheel alignment check"
+    ],
+    "faqs": [
+      {
+        "q": "Why does my car clunk over speed breakers?",
+        "a": "Usually worn stabilizer link rods, lower arm bushes, or strut mounts. We inspect on our 2-post lift before quoting."
+      }
+    ]
+  },
+  {
+    "id": "srv-wheel",
+    "slug": "3d-wheel-alignment-balancing",
+    "name": "3D Wheel Alignment & Balancing",
+    "category": "Wheels & Tyres",
+    "icon": "Gauge",
+    "shortDesc": "Hunter-grade 3D laser alignment, digital weight balancing & 5-wheel tyre rotation.",
+    "priceMin": 899,
+    "priceMax": 1799,
+    "duration": "45 Mins",
+    "warranty": "15 Days Pull-Free",
+    "rating": 4.9,
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Camber, caster & toe laser adjustment to OEM specs",
+      "Computerized dynamic wheel balancing (clip/stick weights)",
+      "4 or 5-wheel cross rotation",
+      "Tyre tread depth & sidewall bulge audit",
+      "Nitrogen air top-up"
+    ],
+    "faqs": [
+      {
+        "q": "How often should I align my wheels?",
+        "a": "Every 5,000 km or immediately after hitting a deep pothole or replacing suspension parts."
+      }
+    ]
+  },
+  {
+    "id": "srv-detailing",
+    "slug": "ceramic-coating-and-detailing",
+    "name": "9H Ceramic & Deep Detailing",
+    "category": "Detailing",
+    "icon": "Sparkles",
+    "shortDesc": "3-step swirl correction, 9H hydrophobic ceramic armor & steam-sanitized leather cabin.",
+    "priceMin": 4999,
+    "priceMax": 14999,
+    "duration": "1–2 Days",
+    "warranty": "2 Years Hydrophobic",
+    "rating": 4.9,
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Snow-foam decontamination & clay bar treatment",
+      "3-stage rotary + dual-action swirl & oxidation removal",
+      "9H SiO2 ceramic coating on paint, trims & alloy faces",
+      "Interior steam extraction & UV leather conditioning",
+      "Headlight restoration & windshield rain-repellent coat"
+    ],
+    "faqs": [
+      {
+        "q": "Does ceramic coating protect against stone chips?",
+        "a": "Ceramic guards against UV fade, bird droppings, and micro-swirls. For stone chips, ask us about TPU Paint Protection Film (PPF)."
+      }
+    ]
+  },
+  {
+    "id": "srv-battery",
+    "slug": "battery-and-electrical-care",
+    "name": "Battery & Electrical Repair",
+    "category": "Diagnostics",
+    "icon": "Zap",
+    "shortDesc": "Amaron/Exide battery replacement, starter motor, alternator & wiring harness fixes.",
+    "priceMin": 799,
+    "priceMax": 6999,
+    "duration": "1–2 Hours",
+    "warranty": "Up to 48 Months (Battery)",
+    "rating": 4.8,
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1597762470488-3877b1f538c6?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "Digital CCA & state-of-health battery load test",
+      "Parasitic drain & alternator charging voltage check",
+      "Terminal anti-corrosion treatment",
+      "Genuine Amaron / Exide DIN & JIS battery swap",
+      "BMS registration for modern start-stop cars"
+    ],
+    "faqs": [
+      {
+        "q": "Do you offer jump-start or battery delivery?",
+        "a": "Yes, our mobile van reaches anywhere in Ahmedabad within 35–45 minutes."
+      }
+    ]
+  },
+  {
+    "id": "srv-clutch",
+    "slug": "clutch-and-transmission-care",
+    "name": "Clutch & Gearbox Overhaul",
+    "category": "Brakes & Suspension",
+    "icon": "Cog",
+    "shortDesc": "Valeo/LuK clutch plate, pressure plate, flywheel skimming & DSG/AT fluid flush.",
+    "priceMin": 5499,
+    "priceMax": 16999,
+    "duration": "1 Day",
+    "warranty": "6 Months / 10,000 km",
+    "rating": 4.8,
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "included": [
+      "OEM Valeo / LuK clutch plate & pressure plate kit",
+      "Release bearing & slave cylinder inspection",
+      "Flywheel surface machining / dual-mass check",
+      "OEM manual / ATF / DSG transmission oil flush",
+      "Clutch pedal free-play & bite-point calibration"
+    ],
+    "faqs": [
+      {
+        "q": "What are signs of a worn clutch?",
+        "a": "Hard clutch pedal, high biting point, judder on launch, or rising RPM without matching acceleration."
+      }
+    ]
+  }
+]

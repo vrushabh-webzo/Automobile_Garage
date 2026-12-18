@@ -1,0 +1,50 @@
+[
+  {
+    "id": "blog-1",
+    "slug": "synthetic-vs-mineral-engine-oil-indian-summers",
+    "title": "Synthetic vs Mineral Engine Oil: What Survives 45°C Indian Summers?",
+    "excerpt": "Why 0W-20 and 5W-30 full-synthetic oils resist thermal breakdown in bumper-to-bumper Ahmedabad traffic.",
+    "category": "Engine Care",
+    "readTime": "4 min read",
+    "date": "2026-11-22",
+    "author": "Vikram Jadeja, Master Tech",
+    "image": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "content": [
+      "During peak Gujarat summers, ambient road temperatures easily cross 45°C. In stop-and-go city traffic, your engine oil temperature climbs even higher, causing conventional mineral oils to thin out and oxidize rapidly.",
+      "Fully synthetic oils are engineered with uniform molecular chains that maintain viscosity film strength at extreme heat while flowing instantly during cold starts. This reduces friction, improves fuel economy by 2–4%, and prevents sludge build-up inside turbochargers.",
+      "Always check your owner's manual for the exact API SP or ACEA C3 rating—never blindly switch to a thicker grade like 20W-50 in modern BS6 engines."
+    ]
+  },
+  {
+    "id": "blog-2",
+    "slug": "5-signs-your-car-needs-wheel-alignment",
+    "title": "5 Early Signs Your Car Needs 3D Wheel Alignment Immediately",
+    "excerpt": "Uneven tyre wear costs thousands more than a ₹899 alignment check. Here is what to watch out for.",
+    "category": "Tyres & Suspension",
+    "readTime": "3 min read",
+    "date": "2026-11-10",
+    "author": "Harshil Panchal, Alignment Specialist",
+    "image": "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "content": [
+      "One hidden pothole on a monsoon evening is enough to knock your front toe or camber angle out of factory tolerance by 1.5 degrees.",
+      "Watch for these five symptoms: steering wheel sitting crooked when driving straight, car drifting left or right on a flat highway, feathered inner/outer tyre edges, squealing tyres on gentle turns, or steering vibration above 80 km/h.",
+      "A 45-minute 3D laser alignment every 5,000 km can easily extend your tyre set life by 15,000+ km."
+    ]
+  },
+  {
+    "id": "blog-3",
+    "slug": "pre-monsoon-and-ac-checklist-for-your-car",
+    "title": "The Complete 10-Minute AC & Cabin Air Checklist Before Peak Heat",
+    "excerpt": "Weak cooling and musty vents are usually caused by a choked cabin filter or dirty condenser—not always a gas leak.",
+    "category": "AC & Comfort",
+    "readTime": "5 min read",
+    "date": "2026-10-25",
+    "author": "Nikhil Solanki, HVAC Lead",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80&fm=webp",
+    "content": [
+      "Before blaming your AC compressor, inspect your cabin pollen filter behind the glovebox. In dusty urban conditions, it clogs within 6,000 km and cuts blower airflow by half.",
+      "Next, check the front condenser behind the bumper grille. Insects, road tar, and dust block heat dissipation, forcing the compressor to work harder and drop fuel mileage.",
+      "Annual automated AC recovery and vacuum leak testing ensures exact refrigerant weight—overfilling is just as harmful as underfilling."
+    ]
+  }
+]

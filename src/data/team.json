@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tech-1",
+    "name": "Vikram Jadeja",
+    "role": "Master Diagnostic Technician",
+    "experience": "14 Years Exp",
+    "certifications": "BOSCH & BMW Certified",
+    "specialty": "ECU Diagnostics, German Powertrains",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80&fm=webp"
+  },
+  {
+    "id": "tech-2",
+    "name": "Harshil Panchal",
+    "role": "Lead Suspension & Chassis Engineer",
+    "experience": "11 Years Exp",
+    "certifications": "ASE Master Chassis",
+    "specialty": "3D Alignment, Brakes & Steering",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80&fm=webp"
+  },
+  {
+    "id": "tech-3",
+    "name": "Nikhil Solanki",
+    "role": "HVAC & Electrical Specialist",
+    "experience": "9 Years Exp",
+    "certifications": "Denso & Subros Certified",
+    "specialty": "Auto AC, Hybrid & CAN-Bus Wiring",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80&fm=webp"
+  },
+  {
+    "id": "tech-4",
+    "name": "Imran Qureshi",
+    "role": "Head of Bodyshop & Paint Booth",
+    "experience": "13 Years Exp",
+    "certifications": "Glasurit Master Refinisher",
+    "specialty": "Color Matching, 9H Ceramic & PPF",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=500&q=80&fm=webp"
+  }
+]

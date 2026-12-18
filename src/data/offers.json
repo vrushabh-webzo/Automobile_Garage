@@ -1,0 +1,35 @@
+[
+  {
+    "code": "FIRST10",
+    "title": "10% OFF First Periodic Service",
+    "description": "Flat 10% instant discount on Standard, Premium or Comprehensive service packages for new vehicles.",
+    "discountType": "percent",
+    "value": 10,
+    "maxDiscount": 1200,
+    "minOrder": 2000,
+    "validTill": "2027-03-31",
+    "badge": "NEW CUSTOMER"
+  },
+  {
+    "code": "WINTER15",
+    "title": "15% OFF Brake & AC Combo",
+    "description": "Save 15% up to ₹1,500 when booking any service above ₹3,500 this season.",
+    "discountType": "percent",
+    "value": 15,
+    "maxDiscount": 1500,
+    "minOrder": 3500,
+    "validTill": "2027-02-28",
+    "badge": "SEASONAL"
+  },
+  {
+    "code": "ALIGN500",
+    "title": "Flat ₹500 OFF 3D Alignment + Wash",
+    "description": "Instant ₹500 off on orders above ₹4,500 including 3D Wheel Alignment & Detailing.",
+    "discountType": "flat",
+    "value": 500,
+    "maxDiscount": 500,
+    "minOrder": 4500,
+    "validTill": "2027-06-30",
+    "badge": "POPULAR"
+  }
+]

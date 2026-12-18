@@ -1,0 +1,57 @@
+[
+  {
+    "id": "rev-1",
+    "name": "Rohan Patel",
+    "city": "Satellite, Ahmedabad",
+    "car": "Hyundai Creta SX (2022)",
+    "service": "Periodic Maintenance Service",
+    "rating": 5,
+    "date": "2026-11-28",
+    "comment": "Way better transparency than the authorized dealer. They sent WhatsApp photos of my old air filter and brake pads on the lift before replacing anything. Saved almost ₹4,200.",
+    "avatar": "RP"
+  },
+  {
+    "id": "rev-2",
+    "name": "Meera Deshmukh",
+    "city": "Prahlad Nagar, Ahmedabad",
+    "car": "Honda City ZX (2021)",
+    "service": "Denting & Paint Booth Finish",
+    "rating": 5,
+    "date": "2026-11-19",
+    "comment": "Someone scraped my rear quarter panel in parking. Apex Torque matched the Pearl White shade inside their paint booth so well you literally cannot spot the repair.",
+    "avatar": "MD"
+  },
+  {
+    "id": "rev-3",
+    "name": "Siddharth Mehta",
+    "city": "Bopal, Ahmedabad",
+    "car": "BMW 330i M Sport (2020)",
+    "service": "OBD-II & ECU Diagnostics",
+    "rating": 5,
+    "date": "2026-11-08",
+    "comment": "Had a drivetrain warning light that two local garages couldn't diagnose. Their master tech pinpointed a boost pressure sensor fault in 30 minutes using OEM scan tools.",
+    "avatar": "SM"
+  },
+  {
+    "id": "rev-4",
+    "name": "Karanvir Singh",
+    "city": "Thaltej, Ahmedabad",
+    "car": "Tata Nexon EV / XZ+ (2023)",
+    "service": "3D Wheel Alignment & Balancing",
+    "rating": 5,
+    "date": "2026-10-29",
+    "comment": "Steering was pulling left after a highway trip to Udaipur. The 3D alignment report showed exact before/after camber numbers. Smooth as glass now.",
+    "avatar": "KS"
+  },
+  {
+    "id": "rev-5",
+    "name": "Ananya Shah",
+    "city": "Navrangpura, Ahmedabad",
+    "car": "Maruti Suzuki Baleno (2021)",
+    "service": "AC Service & Gas Recharge",
+    "rating": 4,
+    "date": "2026-10-14",
+    "comment": "Free pickup from my office at 9:30 AM and car was back by 2 PM with ice-cold AC. Live job tracker link kept me updated without calling anyone.",
+    "avatar": "AS"
+  }
+]
