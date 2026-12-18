@@ -5,8 +5,6 @@ import { useDispatch, useSelector } from 'react-redux';
 import { AnimatePresence, motion } from 'motion/react';
 import {
   Phone,
-  Sun,
-  Moon,
   Menu,
   X,
   Clock,
@@ -14,14 +12,14 @@ import {
   User,
   ShieldAlert,
 } from 'lucide-react';
-import { toggleTheme, setMobileDrawerOpen, setRsaModalOpen } from '@/features/ui/uiSlice';
+import { setMobileDrawerOpen, setRsaModalOpen } from '@/features/ui/uiSlice';
 import { GARAGE_CONFIG } from '@/utils/constants';
 import { useTranslation } from '@/hooks/useTranslation';
 import { Button } from '@/components/ui/Button';
 
 export function Header() {
   const dispatch = useDispatch();
-  const { theme, mobileDrawerOpen } = useSelector((s) => s.ui);
+  const { mobileDrawerOpen } = useSelector((s) => s.ui);
   const { user } = useSelector((s) => s.auth);
   const { t } = useTranslation();
   const [scrolled, setScrolled] = useState(false);
@@ -135,15 +133,6 @@ export function Header() {
               <Phone className="h-3.5 w-3.5 text-amber" />
               {GARAGE_CONFIG.phone}
             </a>
-
-            <button
-              type="button"
-              onClick={() => dispatch(toggleTheme())}
-              aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
-              className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[var(--border-line)] bg-[var(--surface-card)] transition-colors hover:border-amber"
-            >
-              {theme === 'light' ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4 text-amber" />}
-            </button>
 
             <Link
               to={user ? '/dashboard' : '/login'}

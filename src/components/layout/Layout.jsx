@@ -1,7 +1,6 @@
 // src/components/layout/Layout.jsx
 import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router';
-import { useSelector } from 'react-redux';
 import Lenis from 'lenis';
 import { AnimatePresence, motion } from 'motion/react';
 import { Header } from '@/components/layout/Header';
@@ -13,12 +12,11 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 export function Layout() {
   const location = useLocation();
-  const theme = useSelector((s) => s.ui.theme);
   const reducedMotion = useReducedMotion();
 
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', theme === 'dark');
-  }, [theme]);
+    document.documentElement.classList.remove('dark');
+  }, []);
 
   useEffect(() => {
     if (reducedMotion) return;

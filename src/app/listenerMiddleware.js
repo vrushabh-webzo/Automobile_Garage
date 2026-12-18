@@ -1,6 +1,6 @@
 // src/app/listenerMiddleware.js
 import { createListenerMiddleware, isAnyOf } from '@reduxjs/toolkit';
-import { toggleTheme, setTheme, setLang } from '@/features/ui/uiSlice';
+import { setLang } from '@/features/ui/uiSlice';
 import {
   loginUser,
   registerUser,
@@ -20,19 +20,6 @@ import {
 import { STORAGE_KEYS } from '@/utils/constants';
 
 export const listenerMiddleware = createListenerMiddleware();
-
-listenerMiddleware.startListening({
-  matcher: isAnyOf(toggleTheme, setTheme),
-  effect: (_action, listenerApi) => {
-    const theme = listenerApi.getState().ui.theme;
-    try {
-      localStorage.setItem(STORAGE_KEYS.THEME, theme);
-    } catch {
-      // ignore
-    }
-    document.documentElement.classList.toggle('dark', theme === 'dark');
-  },
-});
 
 listenerMiddleware.startListening({
   matcher: isAnyOf(setLang),

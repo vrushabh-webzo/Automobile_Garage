@@ -1,35 +1,17 @@
 // src/features/ui/uiSlice.js
 import { createSlice } from '@reduxjs/toolkit';
-import { STORAGE_KEYS } from '@/utils/constants';
-
-const getInitialTheme = () => {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.THEME);
-    if (saved === 'dark' || saved === 'light') return saved;
-  } catch {
-    // ignore storage errors
-  }
-  return 'light';
-};
 
 const getInitialLang = () => 'en';
 
 const uiSlice = createSlice({
   name: 'ui',
   initialState: {
-    theme: getInitialTheme(),
     lang: getInitialLang(),
     mobileDrawerOpen: false,
     rsaModalOpen: false,
     initialLoaderDone: false,
   },
   reducers: {
-    toggleTheme(state) {
-      state.theme = state.theme === 'light' ? 'dark' : 'light';
-    },
-    setTheme(state, action) {
-      state.theme = action.payload;
-    },
     setLang(state, action) {
       state.lang = action.payload;
     },
@@ -46,8 +28,6 @@ const uiSlice = createSlice({
 });
 
 export const {
-  toggleTheme,
-  setTheme,
   setLang,
   setMobileDrawerOpen,
   setRsaModalOpen,

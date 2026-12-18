@@ -53,7 +53,6 @@ export const JOB_STATUS_STEPS = [
 
 export const STORAGE_KEYS = {
   AUTH: 'apex_torque_auth',
-  THEME: 'apex_torque_theme',
   BOOKING_DRAFT: 'apex_torque_booking_draft',
   LANG: 'apex_torque_lang',
   COOKIE_CONSENT: 'apex_torque_cookie_consent',
