@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import { Link, NavLink } from 'react-router';
 import { useDispatch, useSelector } from 'react-redux';
-import { AnimatePresence, motion } from 'motion/react';
+import { AnimatePresence, motion as Motion } from 'motion/react';
 import {
   Phone,
   Menu,
@@ -26,6 +26,7 @@ export function Header() {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -42,31 +43,43 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full">
       {/* Top announcement bar */}
-      <div className="bg-steel-900 text-xs text-white/90 border-b border-white/10">
-        <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">
-          <div className="flex items-center gap-4">
-            <span className="inline-flex items-center gap-1.5 font-medium">
-              <Truck className="h-3.5 w-3.5 text-amber" />
-              <span className="hidden sm:inline">{t.announcement}</span>
-              <span className="sm:hidden">Free Pickup & Drop • Ahmedabad</span>
-            </span>
-          </div>
-          <div className="flex items-center gap-4">
-            <span className="hidden items-center gap-1.5 text-muted-dark lg:inline-flex">
-              <Clock className="h-3.5 w-3.5 text-amber" />
-              {GARAGE_CONFIG.hoursWeekday}
-            </span>
-            <button
-              type="button"
-              onClick={() => dispatch(setRsaModalOpen(true))}
-              className="inline-flex cursor-pointer items-center gap-1 font-mono text-[11px] font-bold text-amber hover:underline"
-            >
-              <ShieldAlert className="h-3.5 w-3.5" />
-              24x7 SOS
-            </button>
-          </div>
-        </div>
-      </div>
+      <AnimatePresence initial={false}>
+        {!scrolled && (
+          <Motion.div
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="overflow-hidden"
+          >
+            <div className="border-b border-white/10 bg-steel-900 text-xs text-white/90">
+              <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">
+                <div className="flex items-center gap-4">
+                  <span className="inline-flex items-center gap-1.5 font-medium">
+                    <Truck className="h-3.5 w-3.5 text-amber" />
+                    <span className="hidden sm:inline">{t.announcement}</span>
+                    <span className="sm:hidden">Free Pickup & Drop • Ahmedabad</span>
+                  </span>
+                </div>
+                <div className="flex items-center gap-4">
+                  <span className="hidden items-center gap-1.5 text-muted-dark lg:inline-flex">
+                    <Clock className="h-3.5 w-3.5 text-amber" />
+                    {GARAGE_CONFIG.hoursWeekday}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => dispatch(setRsaModalOpen(true))}
+                    className="inline-flex cursor-pointer items-center gap-1 font-mono text-[11px] font-bold text-amber hover:underline"
+                  >
+                    <ShieldAlert className="h-3.5 w-3.5" />
+                    24x7 SOS
+                  </button>
+                </div>
+              </div>
+            </div>
+          </Motion.div>
+        )}
+      </AnimatePresence>
 
       {/* Main sticky navbar */}
       <div
@@ -110,7 +123,7 @@ export function Header() {
                   <>
                     <span>{item.label}</span>
                     {isActive && (
-                      <motion.span
+                      <Motion.span
                         layoutId="nav-underline"
                         className="absolute right-0 bottom-0 left-0 h-[2px] rounded-full bg-amber"
                       />
@@ -158,7 +171,7 @@ export function Header() {
       {/* Mobile full-screen drawer */}
       <AnimatePresence>
         {mobileDrawerOpen && (
-          <motion.div
+          <Motion.div
             initial={{ opacity: 0, x: '100%' }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
@@ -182,7 +195,7 @@ export function Header() {
             <nav className="mt-8 flex flex-1 flex-col gap-3">
               {[...navItems, { to: '/offers', label: 'Offers & Coupons' }, { to: '/about', label: t.nav.about }].map(
                 (item, idx) => (
-                  <motion.div
+                  <Motion.div
                     key={item.to}
                     initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
@@ -195,7 +208,7 @@ export function Header() {
                     >
                       {item.label}
                     </Link>
-                  </motion.div>
+                  </Motion.div>
                 )
               )}
             </nav>
@@ -214,7 +227,7 @@ export function Header() {
                 </Button>
               </Link>
             </div>
-          </motion.div>
+          </Motion.div>
         )}
       </AnimatePresence>
     </header>
