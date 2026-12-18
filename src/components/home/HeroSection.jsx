@@ -3,7 +3,15 @@ import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { useDispatch } from 'react-redux';
 import { motion as Motion } from 'motion/react';
-import { ArrowRight, ShieldCheck, Wrench, Truck, Sparkles, Star } from 'lucide-react';
+import {
+  ArrowRight,
+  ChevronDown,
+  ShieldCheck,
+  Wrench,
+  Truck,
+  Sparkles,
+  Star,
+} from 'lucide-react';
 import { GARAGE_CONFIG, FUEL_TYPES } from '@/utils/constants';
 import { useTranslation } from '@/hooks/useTranslation';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -177,22 +185,25 @@ export function HeroSection() {
                   <label className="mb-1 block font-mono text-[11px] uppercase text-muted-dark">
                     Car Brand
                   </label>
-                  <select
-                    value={quickBrand}
-                    onChange={(e) => {
-                      const next = e.target.value;
-                      setQuickBrand(next);
-                      const found = brandsData.find((b) => b.name === next);
-                      if (found?.models[0]) setQuickModel(found.models[0].name);
-                    }}
-                    className="h-11 w-full rounded-[12px] border border-white/15 bg-steel-900 px-3.5 text-sm text-white focus:border-amber focus:outline-none"
-                  >
-                    {brandsData.map((b) => (
-                      <option key={b.id} value={b.name}>
-                        {b.name}
-                      </option>
-                    ))}
-                  </select>
+                  <div className="relative">
+                    <select
+                      value={quickBrand}
+                      onChange={(e) => {
+                        const next = e.target.value;
+                        setQuickBrand(next);
+                        const found = brandsData.find((b) => b.name === next);
+                        if (found?.models[0]) setQuickModel(found.models[0].name);
+                      }}
+                      className="h-11 w-full appearance-none rounded-[12px] border border-white/15 bg-steel-900 py-2 pl-3.5 pr-11 text-sm text-white focus:border-amber focus:outline-none"
+                    >
+                      {brandsData.map((b) => (
+                        <option key={b.id} value={b.name}>
+                          {b.name}
+                        </option>
+                      ))}
+                    </select>
+                    <ChevronDown className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-white/70" />
+                  </div>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
@@ -200,33 +211,39 @@ export function HeroSection() {
                     <label className="mb-1 block font-mono text-[11px] uppercase text-muted-dark">
                       Model
                     </label>
-                    <select
-                      value={quickModel}
-                      onChange={(e) => setQuickModel(e.target.value)}
-                      className="h-11 w-full rounded-[12px] border border-white/15 bg-steel-900 px-3.5 text-sm text-white focus:border-amber focus:outline-none"
-                    >
-                      {selectedBrandObj.models.map((m) => (
-                        <option key={m.name} value={m.name}>
-                          {m.name}
-                        </option>
-                      ))}
-                    </select>
+                    <div className="relative">
+                      <select
+                        value={quickModel}
+                        onChange={(e) => setQuickModel(e.target.value)}
+                        className="h-11 w-full appearance-none rounded-[12px] border border-white/15 bg-steel-900 py-2 pl-3.5 pr-11 text-sm text-white focus:border-amber focus:outline-none"
+                      >
+                        {selectedBrandObj.models.map((m) => (
+                          <option key={m.name} value={m.name}>
+                            {m.name}
+                          </option>
+                        ))}
+                      </select>
+                      <ChevronDown className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-white/70" />
+                    </div>
                   </div>
                   <div>
                     <label className="mb-1 block font-mono text-[11px] uppercase text-muted-dark">
                       Fuel
                     </label>
-                    <select
-                      value={quickFuel}
-                      onChange={(e) => setQuickFuel(e.target.value)}
-                      className="h-11 w-full rounded-[12px] border border-white/15 bg-steel-900 px-3.5 text-sm text-white focus:border-amber focus:outline-none"
-                    >
-                      {FUEL_TYPES.map((f) => (
-                        <option key={f} value={f}>
-                          {f}
-                        </option>
-                      ))}
-                    </select>
+                    <div className="relative">
+                      <select
+                        value={quickFuel}
+                        onChange={(e) => setQuickFuel(e.target.value)}
+                        className="h-11 w-full appearance-none rounded-[12px] border border-white/15 bg-steel-900 py-2 pl-3.5 pr-11 text-sm text-white focus:border-amber focus:outline-none"
+                      >
+                        {FUEL_TYPES.map((f) => (
+                          <option key={f} value={f}>
+                            {f}
+                          </option>
+                        ))}
+                      </select>
+                      <ChevronDown className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-white/70" />
+                    </div>
                   </div>
                 </div>
 
