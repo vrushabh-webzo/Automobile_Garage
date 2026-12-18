@@ -1,4 +1,3 @@
-// src/components/layout/InitialLoader.jsx
 import { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { AnimatePresence, motion } from 'motion/react';
@@ -10,6 +9,7 @@ export function InitialLoader() {
   const dispatch = useDispatch();
   const done = useSelector((s) => s.ui.initialLoaderDone);
   const reduced = useReducedMotion();
+  const duration = reduced ? 0.12 : 0.75;
 
   useEffect(() => {
     const timer = setTimeout(() => dispatch(setInitialLoaderDone()), reduced ? 120 : 850);
@@ -22,46 +22,52 @@ export function InitialLoader() {
         <motion.div
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.35 }}
-          className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-steel-900 text-white"
+          transition={{ duration: 0.3 }}
+          role="status"
+          aria-label={`Loading ${GARAGE_CONFIG.name}`}
+          className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden bg-[#171a1e] text-white"
         >
-          <svg viewBox="0 0 120 80" className="w-32">
-            <path
-              d="M 16 66 A 44 44 0 0 1 104 66"
-              fill="none"
-              stroke="#2E333A"
-              strokeWidth="8"
-              strokeLinecap="round"
-            />
-            <motion.path
-              d="M 16 66 A 44 44 0 0 1 104 66"
-              fill="none"
-              stroke="#FFB21A"
-              strokeWidth="8"
-              strokeLinecap="round"
-              strokeDasharray={138}
-              initial={{ strokeDashoffset: 138 }}
-              animate={{ strokeDashoffset: 20 }}
-              transition={{ duration: 0.7, ease: 'easeOut' }}
-            />
-            <motion.line
-              x1="60"
-              y1="66"
-              x2="60"
-              y2="28"
-              stroke="#FFFFFF"
-              strokeWidth="3"
-              strokeLinecap="round"
-              style={{ transformOrigin: '60px 66px' }}
-              initial={{ rotate: -70 }}
-              animate={{ rotate: 55 }}
-              transition={{ duration: 0.7, ease: 'easeOut' }}
-            />
-            <circle cx="60" cy="66" r="5" fill="#FFB21A" />
-          </svg>
-          <p className="mt-3 font-mono text-xs tracking-[0.22em] uppercase text-amber">
-            {GARAGE_CONFIG.shortName}
-          </p>
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_42%,rgba(255,178,26,0.12),transparent_40%)]"
+          />
+
+          <div className="relative flex w-full max-w-sm flex-col items-center px-6 text-center">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration, ease: 'easeOut' }}
+              className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-white p-2 shadow-[0_8px_32px_rgba(255,178,26,0.12)]"
+            >
+              <img src="/logo.png" alt="" className="h-full w-full object-contain" />
+            </motion.div>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration, delay: reduced ? 0 : 0.08 }}
+              className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl"
+            >
+              {GARAGE_CONFIG.name}
+            </motion.h1>
+            <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-white/50">
+              {GARAGE_CONFIG.subtitle}
+            </p>
+
+            <div className="mt-9 w-48">
+              <div className="h-[3px] overflow-hidden rounded-full bg-white/10">
+                <motion.div
+                  className="h-full origin-left rounded-full bg-amber"
+                  initial={{ scaleX: 0 }}
+                  animate={{ scaleX: 1 }}
+                  transition={{ duration, ease: 'easeInOut' }}
+                />
+              </div>
+              <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.16em] text-white/40">
+                Preparing your experience
+              </p>
+            </div>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>
